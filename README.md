@@ -1,10 +1,10 @@
 # Masteroppgave – vannføring på Norwegian Jade
 
-[Master.py](kode/Master.py) beregner tabell 1–10 og tegner figur 8–26 i masteroppgaven. Resultatene vises i Python. Originalfilene forblir uendret.
+[Master.py](kode/Master.py) beregner tabell 1–10 og tegner figur 7–26 i masteroppgaven. Resultatene vises i Python. Originalfilene forblir uendret.
 
 ## Datagrunnlag
 
-Analysen krever fire filer som distribueres separat. Legg dem i mappen `datagrunnlag/` ved siden av `kode/`.
+De fire originalfilene fra Ship Planner AS er ikke inkludert av hensyn til konfidensialitet. Analysen krever godkjent tilgang til alle fire. Legg dem i en lokal mappe kalt `datagrunnlag` ved siden av `kode`. Behold de opprinnelige filnavnene.
 
 | Fil | Innhold |
 | --- | --- |
@@ -25,6 +25,19 @@ python3.12 -m venv .venv
 .venv/bin/python kode/Master.py
 ```
 
+## Koden
+
+[Master.py](kode/Master.py) viser rekkefølgen på beregningene. Hjelpefilene ligger i samme mappe.
+
+| Filer | Oppgave |
+| --- | --- |
+| `valg.py`, `les_data.py` | Grenser, innlesing og datavask |
+| `regnemetoder.py`, `sensortid.py` | Volum, tidsforskjeller og de to tolkningene av sensortid |
+| `perioder.py`, `vannbalanse.py` | Døgn, natt, havn, seilas og samtidige målinger |
+| `mellomtabeller.py`, `resultater.py` | Dele tabeller mellom beregninger, beregne spareeksempler og vise tabell 1–10 |
+| `arbeidsflyt.py` | Figur 7 |
+| `grafstil.py`, `grafer.py`, `tidsgrafer.py` | Felles oppsett og figur 8–26 |
+
 ## Resultater
 
 | Tema | Figurer | Tabeller |
@@ -35,6 +48,8 @@ python3.12 -m venv .venv
 | Negative verdier fra FM06 | 22 | 6 |
 | Antatt UTC og antatt lokal sensortid | 23–26 | 7–8 |
 | Betingede spareberegninger | – | 3, 9–10 |
+
+Figur 1–6 er illustrasjoner og foto. Figur 7 viser metoden. Figur 8–26 bygger på målingene. Noen figurer er beskåret i oppgaven.
 
 ## Forutsetninger
 

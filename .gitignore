@@ -5,3 +5,15 @@
 !/kode/
 /kode/*
 !/kode/Master.py
+!/kode/arbeidsflyt.py
+!/kode/grafer.py
+!/kode/grafstil.py
+!/kode/les_data.py
+!/kode/mellomtabeller.py
+!/kode/perioder.py
+!/kode/regnemetoder.py
+!/kode/resultater.py
+!/kode/sensortid.py
+!/kode/tidsgrafer.py
+!/kode/valg.py
+!/kode/vannbalanse.py
